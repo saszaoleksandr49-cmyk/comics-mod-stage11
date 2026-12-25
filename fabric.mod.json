@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "comics",
+  "version": "0.1.0",
+  "name": "Comics Studio",
+  "description": "Создание комиксов из скриншотов прямо в игре",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.comics.client.ComicsClient"] },
+  "depends": { "minecraft": "~26.3", "fabricloader": ">=0.19.5", "fabric-api": "*", "java": ">=25" }
+}
